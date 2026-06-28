@@ -1,0 +1,106 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f4f4;
+}
+
+.container{
+width:95%;
+margin:auto;
+padding:20px;
+}
+
+.header{
+background:#2563eb;
+color:white;
+padding:20px;
+margin-bottom:20px;
+text-align:center;
+border-radius:8px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+th{
+background:#2563eb;
+color:white;
+padding:12px;
+}
+
+td{
+padding:12px;
+text-align:center;
+border-bottom:1px solid #ddd;
+}
+
+.edit{
+background:green;
+color:white;
+border:none;
+padding:8px 15px;
+margin-right:5px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.delete{
+background:red;
+color:white;
+border:none;
+padding:8px 15px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+opacity:.8;
+}
+
+.form-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+.form-box h2 {
+  margin-bottom: 20px;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  margin-bottom: 5px;
+}
+
+.form-box p {
+  color: red;
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+
+.form-box button {
+  margin-right: 10px;
+  margin-top: 15px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
